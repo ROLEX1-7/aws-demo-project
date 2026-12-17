@@ -21,7 +21,7 @@ app.get("/health" , (req,res) =>{
 });
 
 app.get("/heavy" , (req,res)=>{
-    for(let i = 0 ; i<100000000 ; i++){}
+    for(let i = 0 ; i<10000000000000000 ; i++){}
     res.json({
         message:"heeavy hai bhai",
         serveradd: ip.address()
